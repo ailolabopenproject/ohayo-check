@@ -163,3 +163,13 @@ MITライセンスです。詳細は [LICENSE](LICENSE) を参照してくださ
 広げたものです。
 
 Python 3、外部依存なし。
+
+
+## 関連ツール
+
+「AIに任せる前の点検」をテーマにした姉妹ツールです。
+
+- [Prompt Cleaner](https://github.com/ailolabopenproject/prompt-cleaner) — プロンプトを直すたびに古い指示が残って矛盾していませんか。重複・矛盾・デッドコードを、自動削除せず確認候補として出します。
+- [Between Cuts](https://github.com/ailolabopenproject/between-cuts) — カットとカットの間で、髪色や小道具が変わっていませんか。複数カットの継続性の破綻を生成前に見つけます。
+- [Unlimited Skills Workshop](https://github.com/ailolabopenproject/unlimited-skills-workshop) — skillを入れたいけど、どれを選べばいいか分かりませんか。「無駄のない80%」の最小構成と、不採用リスト・残り20%の代償を示します。
+- [AI Literacy Open Lab](https://github.com/ailolabopenproject/ai-literacy-openproject-) — これらの道具の土台にある、AIリテラシーと4Dフレームワークの教材・研究です。
